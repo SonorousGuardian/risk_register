@@ -64,24 +64,6 @@ To use this dashboard, your CSV file must follow this standard Risk Register sch
 4.  **Access the Dashboard**
     The app will open automatically in your browser at `http://localhost:8501`.
 
-## 🧠 Logic: The Heat Matrix
-One of the core challenges in risk visualization is distinguishing between **Severity** and **Frequency**. This dashboard solves it by:
-1.  **Calculating Severity:** The background color is mathematically generated using `Impact * Likelihood`. A cell at (5,5) is colored **Red (Score 25)**, while (1,1) is **Green (Score 1)**.
-2.  **Calculating Frequency:** The number displayed inside the cell is the count of risks falling into that intersection.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
 ---
 
 **Author:** [Your Name]  
